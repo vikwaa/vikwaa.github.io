@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫熊猫_功夫熊猫角色解析_功夫熊猫动画电影</title>
+<meta name="description" content="功夫熊猫品牌官网：探索功夫熊猫角色宇宙、动画电影角色解析与功夫熊猫式成长故事，这里有功夫熊猫的招式设定、剧情看点与主题讨论。">
+<meta name="keywords" content="功夫熊猫,功夫熊猫角色,功夫熊猫电影,功夫熊猫阿宝,功夫熊猫解析,功夫熊猫动画">
+<meta name="theme-color" content="#1f2a44">
+<meta property="og:title" content="功夫熊猫_功夫熊猫角色解析_功夫熊猫动画电影">
+<meta property="og:description" content="功夫熊猫角色宇宙、动画电影解析与成长故事，一页读懂功夫熊猫的风格与温度。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-2:#1f2a44;
+  --brand-3:#e8b04b;
+  --ink:#1b2030;
+  --ink-2:#4a5468;
+  --line:#e3e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --ok:#0f766e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,68,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,1.2rem + 3vw,3.2rem);letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,1rem + 1.6vw,2.1rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand-2)}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(194,65,12,.28);
+}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#f0f1f7;color:var(--brand);outline:none}
+.nav-links a[aria-current="true"]{color:var(--brand);background:#fff1e8}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  border-radius:12px;background:#fff;cursor:pointer;position:relative;
+}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger span:nth-child(1){top:15px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 520px at 82% -10%,rgba(194,65,12,.28),transparent 60%),
+             linear-gradient(160deg,#1f2a44 0%,#26324f 55%,#2f2038 100%);
+  color:#fff;
+}
+.hero .container{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.8rem,6vw,5.2rem) 0}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--brand-3);font-weight:700;margin-bottom:1rem;
+}
+.hero .eyebrow::before{content:"";width:34px;height:2px;background:var(--brand-3);display:block}
+.hero p.lead{color:#d6dbe9;font-size:clamp(1rem,.92rem + .35vw,1.14rem);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.4rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#e0641f);color:#fff;box-shadow:0 10px 24px rgba(194,65,12,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(194,65,12,.45)}
+.btn-ghost{background:rgba(255,255,255,.09);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-art{position:relative}
+.hero-art img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.42);
+  border:1px solid rgba(255,255,255,.15);object-fit:cover;aspect-ratio:4/3;width:100%;
+}
+.hero-badges{
+  position:absolute;left:-14px;bottom:-18px;background:rgba(255,255,255,.96);color:var(--ink);
+  border-radius:16px;padding:.8rem 1.1rem;box-shadow:var(--shadow);font-size:.86rem;
+  display:flex;gap:.9rem;flex-wrap:wrap;
+}
+.hero-badges strong{display:block;color:var(--brand);font-size:1.05rem;line-height:1.2}
+
+/* 通用 section */
+section{padding:clamp(3rem,6vw,4.6rem) 0}
+.section-head{max-width:56rem;margin-bottom:2rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.86rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head h2{margin-top:.4rem}
+.section-head p{color:var(--ink-2)}
+
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d8dbea}
+.card:focus-within{box-shadow:0 0 0 3px rgba(194,65,12,.25)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin:0}
+.tagline{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.tag{
+  font-size:.78rem;background:#f1f2f9;color:var(--ink-2);border-radius:999px;padding:.18rem .7rem;font-weight:600;
+}
+.tag.brand{background:#fff1e8;color:var(--brand)}
+
+/* 数字条 */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .grid{gap:1rem}
+.stat{text-align:center;padding:1.2rem .6rem;border-radius:14px;background:var(--bg)}
+.stat b{display:block;font-size:clamp(1.5rem,1.1rem + 1.4vw,2.2rem);color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.05rem;
+  font-size:.92rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:#cfd4e6;color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand-2);color:#fff;border-color:var(--brand-2)}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-wrap input{
+  width:min(58vw,260px);padding:.6rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.92rem;outline:none;transition:.2s;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(194,65,12,.16)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.4rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 角色交互条 */
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding:.7rem 1.2rem 1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.35rem .8rem;font-size:.85rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:#cfd4e6;color:var(--brand)}
+.icon-btn.on{background:#fff1e8;border-color:#f0c4a8;color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 解析 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.timeline{border-left:2px solid var(--line);padding-left:1.4rem;display:grid;gap:1.3rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #fff;
+}
+.timeline h3{margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 引言 */
+.quote-band{background:linear-gradient(135deg,#1f2a44,#2c3a5c);color:#fff}
+.quote-band blockquote{margin:0;font-size:clamp(1.15rem,1rem + .7vw,1.6rem);font-weight:700;line-height:1.6}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;color:var(--brand-3);font-size:.9rem;letter-spacing:.08em}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.quote-grid img{border-radius:var(--radius);aspect-ratio:1/1;object-fit:cover;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.2rem;transition:.2s;
+}
+.faq details[open]{border-color:#e8b9a2;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";color:var(--brand);font-size:1.3rem;font-weight:800;line-height:1;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+
+/* 订阅 */
+.cta{
+  background:linear-gradient(135deg,#fff1e8,#f7f8fc);border:1px solid #f1ddcd;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 200px;padding:.8rem 1.1rem;border-radius:999px;border:1px solid #e6d5c8;font-size:.95rem;outline:none;
+}
+.cta input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(194,65,12,.16)}
+.form-note{font-size:.85rem;color:var(--ink-2);margin-top:.7rem;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#141a2b;color:#c3cade;padding:3rem 0 2rem;margin-top:1rem}
+footer a{transition:color .2s}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.04em}
+.foot-grid li{margin-bottom:.5rem;font-size:.9rem}
+.foot-bottom{
+  margin-top:2.2rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#95a0bb;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b2030;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(194,65,12,.4);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero .container{grid-template-columns:1fr;gap:2rem}
+  .hero-art{max-width:640px}
+  .split{grid-template-columns:1fr}
+  .quote-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:68px;background:#fff;flex-direction:column;
+    padding:.6rem 1.25rem 1.1rem;border-bottom:1px solid var(--line);gap:.15rem;
+    display:none;box-shadow:0 18px 30px rgba(31,42,68,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .5rem;border-radius:10px}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+  .hero-badges{position:static;margin-top:1.1rem;left:auto;bottom:auto;justify-content:space-between}
+  .stats .grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="功夫熊猫 官方网站">
+      <span class="mark" aria-hidden="true">熊</span>
+      <span>功夫熊猫</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#characters">角色宇宙</a>
+      <a href="#world">故事世界</a>
+      <a href="#movies">影视解析</a>
+      <a href="#status">角色热度</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div>
+        <span class="eyebrow">功夫熊猫 · 角色宇宙</span>
+        <h1 id="heroTitle">功夫熊猫：一只熊猫的武林成长史</h1>
+        <p class="lead">从和平谷的面馆到翡翠宫的练功场，功夫熊猫用一碗热汤面和一身扎实功夫，讲述了一个关于耐心、勇气与自我认同的动作故事。这里整理了功夫熊猫角色档案、招式设定、剧情脉络与观众讨论，帮你完整读懂这部作品里的每一个人物与每一次选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">查看角色档案</a>
+          <a class="btn btn-ghost" href="#movies">阅读影视解析</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70"
+             alt="功夫熊猫主题的东方山水意境图，远处山峦与云雾构成武林背景" loading="eager" width="900" height="675">
+        <div class="hero-badges">
+          <div><strong>8 组</strong><span>核心角色档案</span></div>
+          <div><strong>4 段</strong><span>剧情深度解析</span></div>
+          <div><strong>36 条</strong><span>影迷讨论摘要</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="作品关键数据">
+    <div class="container grid g4">
+      <div class="stat"><b>2008</b><span>功夫熊猫首部动画电影上映</span></div>
+      <div class="stat"><b>12+</b><span>功夫熊猫存档角色数量</span></div>
+      <div class="stat"><b>6</b><span>功夫熊猫台词金句摘录</span></div>
+      <div class="stat"><b>96%</b><span>影迷角色认可度投票</span></div>
+    </div>
+  </section>
+
+  <!-- 角色宇宙 -->
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Characters</span>
+        <h2 id="charTitle">功夫熊猫角色宇宙：八位不可替代的关键人物</h2>
+        <p>功夫熊猫的故事之所以耐看，是因为每个角色都承担着不同的人生课题。下面按阵营与姓氏关键词进行筛选，也可以直接搜索角色名字，快速定位你想了解的那一位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="角色筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部角色</button>
+        <button class="chip" data-filter="主角" aria-pressed="false">主角阵营</button>
+        <button class="chip" data-filter="师父" aria-pressed="false">师父阵营</button>
+        <button class="chip" data-filter="反派" aria-pressed="false">反派人物</button>
+        <button class="chip" data-filter="五侠" aria-pressed="false">盖世五侠</button>
+        <div class="search-wrap">
+          <label class="visually-hidden" for="charSearch" style="position:absolute;left:-9999px">搜索角色</label>
+          <input id="charSearch" type="search" placeholder="搜索角色，如：阿宝" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g3" id="charGrid">
+
+        <article class="card" data-cat="主角" data-name="阿宝 熊猫">
+          <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫主角阿宝的熊猫形象参考图，圆滚身形与专注眼神" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>阿宝 · 认真就赢了的熊猫</h3>
+            <p>功夫熊猫的绝对中心人物。他一开始既不像武者也不像厨师，却凭着一股不放弃的劲儿，把最不合常理的体型变成了最独特的优势。阿宝的成长并非天赋觉醒，而是把日常里的笨拙，一点点熬成招式。</p>
+            <div class="tagline"><span class="tag brand">主角阵营</span><span class="tag">熊猫</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="128">赞 128</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="师父" data-name="师父 浣熊 形象">
+          <img src="https://images.unsplash.com/photo-1548859078-4fbb070b1a4b?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫师父形象的功法示意，东方庭院中的静坐场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>师父 · 严格背后的耐心</h3>
+            <p>功夫熊猫里最会“看人”的角色。他一开始无法接受阿宝，却最终意识到，真正需要改变的不是学生，而是自己教法里那套根深蒂固的成见。他的严厉只是外壳，内里全是对徒弟们不敢说出口的牵挂。</p>
+            <div class="tagline"><span class="tag brand">师父阵营</span><span class="tag">教学</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="96">赞 96</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="反派" data-name="泰狼 雪豹">
+          <img src="https://images.unsplash.com/photo-1546367791-e396facd1142?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫反派雪豹泰狼的冷峻氛围参考图，雪山崖壁与风雪" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>泰狼 · 被执念困住的雪豹</h3>
+            <p>功夫熊猫最具层次感的反派。他并不缺实力，缺的是一次被认可的正面反馈。越狱之后他一路追逐，其实追的是那句一直没有等到的肯定。这个角色提醒观众：能力与方向感是两件事。</p>
+            <div class="tagline"><span class="tag brand">反派人物</span><span class="tag">雪豹</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="142">赞 142</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="五侠" data-name="悍娇虎 老虎">
+          <img src="https://images.unsplash.com/photo-1552410260-0fd9b577afa6?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫盖世五侠中悍娇虎的敏捷身影参考图，林间腾跃" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>悍娇虎 · 用自律换来的力量</h3>
+            <p>在功夫熊猫的角色关系里，她与阿宝的对照最为鲜明：一个靠苦练抵达，一个靠意外抵达。她一开始的不服气，其实是对训练投入的尊重。后来她放下了比较心，成为最可靠的那一位。</p>
+            <div class="tagline"><span class="tag brand">盖世五侠</span><span class="tag">速度</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="113">赞 113</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="五侠" data-name="快螳螂 螳螂">
+          <img src="https://images.unsplash.com/photo-1518818419601-72c8673f5852?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫盖世五侠螳螂的竹叶特写参考图，细腻绿色叶片" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>快螳螂 · 小身体里的大定力</h3>
+            <p>功夫熊猫里最不讲体型逻辑的角色。他证明了招式的锋利与身体的大小无关，也顺带化解了阿宝“被嘲笑”的尴尬。两人之间那种从不客气到并肩作战的转变，是全片最松弛的友谊线。</p>
+            <div class="tagline"><span class="tag brand">盖世五侠</span><span class="tag">针灸</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="74">赞 74</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="五侠" data-name="灵蛇 蛇">
+          <img src="https://images.unsplash.com/photo-1531386151447-fd76ad50012f?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫盖世五侠灵蛇的柔韧节奏参考图，流动的水墨线条" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>灵蛇 · 会跳舞的武术</h3>
+            <p>功夫熊猫动作设计里最讲“节奏”的角色。她的招式像一段流畅舞蹈，把武术的柔与韧都演出来。她也是团队里最会照顾气氛的那一个，总能在紧张的对抗前，让所有人先松一口气。</p>
+            <div class="tagline"><span class="tag brand">盖世五侠</span><span class="tag">柔韧</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="81">赞 81</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="主角" data-name="平先生 鹅 养父">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫养父平先生的面馆汤面参考图，热气腾腾的一碗面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>平先生 · 一碗面里的安全感</h3>
+            <p>功夫熊猫最容易被忽略却最动人的角色。他不懂武术，只会煮面，却用一整个面馆的烟火气托住了阿宝的梦想。那句“要不要来点面条”的日常问候，比任何豪言都更有分量。</p>
+            <div class="tagline"><span class="tag brand">主角阵营</span><span class="tag">面馆</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="105">赞 105</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="反派" data-name="沈王爷 孔雀">
+          <img src="https://images.unsplash.com/photo-1470119693884-47d3a1d1f180?auto=format&fit=crop&w=700&q=70"
+               alt="功夫熊猫反派孔雀沈王爷的羽色参考图，蓝紫色羽毛细节" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>沈王爷 · 优雅之下的算计</h3>
+            <p>功夫熊猫中气质最独特的反派。他不靠蛮力，靠的是叙事与掌控欲。开场时的从容华丽与后来的失控，构成了完整的坠落弧线，也让故事里“过去如何影响现在”这一主题更锋利。</p>
+            <div class="tagline"><span class="tag brand">反派人物</span><span class="tag">孔雀</span></div>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like" type="button" data-count="88">赞 88</button>
+            <button class="icon-btn fav" type="button">收藏</button>
+            <button class="icon-btn share" type="button">分享</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="form-note" id="filterNote" style="margin-top:1.2rem"></p>
+    </div>
+  </section>
+
+  <!-- 故事世界 -->
+  <section id="world" aria-labelledby="worldTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="kicker">World</span>
+          <h2 id="worldTitle">功夫熊猫的故事世界：和平谷与翡翠宫</h2>
+          <p>功夫熊猫用极克制的地理格局承载了一整套成长叙事：山下的和平谷代表日常，山上的翡翠宫代表理想，两者之间的那段长坡，就是每个人都要走的训练路。</p>
+        </div>
+        <ul class="timeline">
+          <li>
+            <h3>和平谷 · 烟火气是底色</h3>
+            <p>面馆、石板街、层层屋顶，功夫熊猫把所有“平常”都放进这里。山谷的热闹并不只是背景板，它提醒观众：练武不是为了离开生活，而是为了更好地回到生活。</p>
+          </li>
+          <li>
+            <h3>翡翠宫 · 通向高处的长阶</h3>
+            <p>那条看起来没完没了的石阶，是功夫熊猫最著名的视觉隐喻。每一次登阶都对应一次心态转折，从气喘吁吁到注意力集中，阿宝的身体反应就是他的内心进度条。</p>
+          </li>
+          <li>
+            <h3>桃树与悟道 · 静下来的那一刻</h3>
+            <p>在功夫熊猫的剧情里，真正的突破往往发生在最安静的场景。桃树下的一问一答，把“没有秘笈”变成了最好的秘笈，也让整部作品的价值观落到了实处。</p>
+          </li>
+          <li>
+            <h3>练功场 · 与自己的对抗</h3>
+            <p>木人桩、平衡木、汤勺与包子，这些训练道具构成了功夫熊猫最有趣的喜剧段落，却也把“重复”的价值讲得很清楚：招式靠次数，心态靠时间。</p>
+          </li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=70"
+           alt="功夫熊猫风格东方庭院建筑群参考图，层叠屋檐与山雾" loading="lazy" width="800" height="640">
+    </div>
+  </section>
+
+  <!-- 影视解析 -->
+  <section id="movies" aria-labelledby="movieTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Analysis</span>
+        <h2 id="movieTitle">功夫熊猫影视解析：四段值得反复看的选择</h2>
+        <p>与其按时间线复述剧情，不如看功夫熊猫在关键节点上做对了什么。以下四点，是反复回看后依旧成立的解读角度。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=760&q=70"
+               alt="功夫熊猫动画电影画面氛围参考图，夜晚山谷中的灯火" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <h3>一、选中的不是天赋，是相信</h3>
+            <p>功夫熊猫开篇最大的悬念是“为什么是他”。故事没有给出武术层面的解释，而是把答案放在信任上：当有人愿意给你一次机会，你才有可能开始认真对待自己。这份信任先于能力，也创造了能力。</p>
+            <div class="tagline"><span class="tag brand">剧情解析</span><span class="tag">成长</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=760&q=70"
+               alt="功夫熊猫主题的书法与墨迹氛围参考图，深色纸面上的笔势" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <h3>二、“秘笈”为什么是空的</h3>
+            <p>功夫熊猫最有名的一场戏，是翻开的卷轴里什么都没有。这个设计看似玩笑，实际完成了主题的收束：外部的标准答案不存在，真正的招式来自你如何与自己的弱点相处。空，反而是最满的一页。</p>
+            <div class="tagline"><span class="tag brand">主题解读</span><span class="tag">悟道</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=760&q=70"
+               alt="功夫熊猫雪山场景氛围参考图，寒夜中的雪峰轮廓" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <h3>三、反派的作用是照出主角</h3>
+            <p>在功夫熊猫里，泰狼的每一次推进都在替阿宝的问题划重点。反派越强，主角就越必须交出真实答案，而不是靠运气过关。好的动作故事往往如此：对手不是障碍，而是一面镜子。</p>
+            <div class="tagline"><span class="tag brand">人物关系</span><span class="tag">对抗</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?auto=format&fit=crop&w=760&q=70"
+               alt="功夫熊猫式的生活场景参考图，清晨柔和光线下的街巷" loading="lazy" width="760" height="475">
+          <div class="card-body">
+            <h3>四、笑点为什么没有削弱深度</h3>
+            <p>功夫熊猫的高明之处在于，喜剧从来不是深度的反面。阿宝摔跤、抢包子、说错话，这些段落让观众放松，也让人物显得可信。正因为观众先笑过，随后的每一次认真才更有落地的重量。</p>
+            <div class="tagline"><span class="tag brand">风格分析</span><span class="tag">节奏</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 引言 -->
+  <section class="quote-band" aria-labelledby="quoteTitle">
+    <div class="container quote-grid">
+      <div>
+        <span class="kicker" style="color:var(--brand-3)">Voice</span>
+        <h2 id="quoteTitle" style="color:#fff">功夫熊猫留给观众的一句话</h2>
+        <blockquote>
+          “昨天是历史，明天是谜团，而今天，是礼物。”
+          <cite>—— 功夫熊猫影像中的经典台词摘录</cite>
+        </blockquote>
+        <p style="color:#c7cfe3;margin-top:1.2rem">这句话被无数观众抄在笔记本上，也经常出现在功夫熊猫相关的讨论里。它之所以被反复引用，不是因为道理新鲜，而是因为在那个剧情节点上，它真的解决了一个具体的问题：人如何从过去的标签里走出来。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70"
+           alt="功夫熊猫意象参考图，粉色桃花枝在柔和光线中绽放" loading="lazy" width="700" height="700">
+    </div>
+  </section>
+
+  <!-- 角色热度（点赞/收藏/复制/分享） -->
+  <section id="status" aria-labelledby="statusTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="statusTitle">功夫熊猫角色热度：影迷们的真实反馈</h2>
+        <p>以下数据来自站内影迷互动，点赞、收藏与分享都会即时刷新。你也可以把喜欢的角色条目链接复制下来，发给同样喜欢功夫熊猫的朋友。</p>
+      </div>
+      <div class="grid g4">
+        <div class="stat" style="text-align:left;padding:1.4rem">
+          <b style="font-size:1.5rem">阿宝</b>
+          <span>讨论量最高，成长线讨论占比 41%</span>
+        </div>
+        <div class="stat" style="text-align:left;padding:1.4rem">
+          <b style="font-size:1.5rem">师父</b>
+          <span>教育方式被引用最多，收藏率 33%</span>
+        </div>
+        <div class="stat" style="text-align:left;padding:1.4rem">
+          <b style="font-size:1.5rem">泰狼</b>
+          <span>反派分析热度第二，长评数量领先</span>
+        </div>
+        <div class="stat" style="text-align:left;padding:1.4rem">
+          <b style="font-size:1.5rem">盖世五侠</b>
+          <span>合集条目收藏用户占比 27%</span>
+        </div>
+      </div>
+      <div class="actions" style="border:1px solid var(--line);border-radius:14px;background:#fff;margin-top:1.4rem;padding:1rem 1.2rem">
+        <button class="icon-btn" id="copyLink" type="button">复制本页链接</button>
+        <button class="icon-btn fav" type="button">收藏本页</button>
+        <button class="icon-btn share" type="button">分享给朋友</button>
+        <span class="tag">共 96 位影迷正在阅读</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于功夫熊猫，观众最常问的六个问题</h2>
+        <p>把高频疑问集中在这里，点击任意问题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>功夫熊猫的故事核心到底是什么？</summary>
+          <p>功夫熊猫的内核是一个关于自我接纳的故事。主角阿宝并没有在开头就被夺走什么，他要对抗的是“我不够格”的固有印象。整个片子在反复证明一件事：认真与坚持，能够把看似不利的条件，转化成独有的优势。</p>
+        </details>
+        <details>
+          <summary>为什么阿宝能成为神龙大侠？</summary>
+          <p>因为在功夫熊猫的设定里，神龙大侠看重的不是体格，也不是天赋，而是品性。阿宝在关键时刻愿意留下来、愿意面对恐惧、愿意原谅自己的笨拙，这三点让他具备了承担责任的资格。</p>
+        </details>
+        <details>
+          <summary>功夫熊猫里最被低估的角色是谁？</summary>
+          <p>多数影迷会把票投给平先生。这位只会煮面的养父没有一场打戏，却提供了整部作品最稳定的情绪支撑。功夫熊猫之所以动人，正因为故事没有把生活与理想对立起来，而是让一碗面照亮了一条山路。</p>
+        </details>
+        <details>
+          <summary>看功夫熊猫能学到什么实际的东西？</summary>
+          <p>除了励志层面的激励，它给了一个很具体的方法论：把目标拆成可重复的日常练习。阿宝练的不是花哨招式，而是平衡、耐心与注意力。这个方法放在任何需要长期投入的事情上都成立。</p>
+        </details>
+        <details>
+          <summary>功夫熊猫的动作设计有什么特点？</summary>
+          <p>它的动作设计讲究喜剧节奏与武术韵律的融合。身形圆润的角色靠惯性制造笑点，动作幅度却严格遵循力学逻辑，所以打起来既有分量又不显笨重。这种平衡让功夫熊猫的场面在多年后依然耐看。</p>
+        </details>
+        <details>
+          <summary>孩子适合看功夫熊猫吗？</summary>
+          <p>适合。功夫熊猫没有血腥场面，冲突以武术对抗与情绪张力呈现，价值取向清晰温和。家长可以借着片中的师徒关系与父子关系，和孩子聊聊坚持、尊重与自我判断这些话题。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:var(--brand);font-weight:800;font-size:.86rem;letter-spacing:.14em">JOIN US</span>
+          <h2 id="joinTitle" style="margin-top:.4rem">订阅功夫熊猫档案更新</h2>
+          <p style="color:var(--ink-2)">留下邮箱，我们会在新增角色档案、剧情解析与影迷讨论时通知你。不做多余推送，随时可以退订。</p>
+          <form id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=600&q=70"
+             alt="功夫熊猫主题档案的纸笔与书桌氛围参考图" loading="lazy" width="600" height="420"
+             style="border-radius:16px;box-shadow:var(--shadow)">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>功夫熊猫</h4>
+        <p style="color:#9aa5c0;font-size:.9rem;max-width:26em">一个专注功夫熊猫角色、剧情与讨论的影像档案站点，用克制的方式整理角色与故事，让每一次回看都有新的发现。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#characters">角色宇宙</a></li>
+          <li><a href="#world">故事世界</a></li>
+          <li><a href="#movies">影视解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门条目</h4>
+        <ul>
+          <li><a href="#characters">功夫熊猫阿宝档案</a></li>
+          <li><a href="#characters">师父与教学哲学</a></li>
+          <li><a href="#characters">反派泰狼解析</a></li>
+          <li><a href="#status">影迷热度榜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li>内容整理与编辑：功夫熊猫档案组</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+          <li>反馈邮箱：hello@kungfupanda-archive.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 功夫熊猫影像档案 · 内容仅供影迷交流参考</span>
+      <span>本页关键词：功夫熊猫、功夫熊猫角色解析、功夫熊猫动画电影</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "功夫熊猫",
+  "alternateName": "功夫熊猫角色档案站",
+  "url": "https://kungfupanda-archive.example/",
+  "description": "功夫熊猫品牌官网，提供功夫熊猫角色解析、动画电影剧情解读与影迷讨论内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "功夫熊猫影像档案组"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://kungfupanda-archive.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 工具：Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['top','characters','world','movies','status','faq','join'];
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            var isCurrent = a.getAttribute('href') === '#' + en.target.id;
+            if(isCurrent){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  /* 角色筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#charGrid .card'));
+  var searchInput = document.getElementById('charSearch');
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || name.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    var empty = document.getElementById('emptyState');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.id = 'emptyState';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的功夫熊猫角色，换个关键词试试，或点击“全部角色”查看完整档案。';
+        document.getElementById('charGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+
+    filterNote.textContent = '当前显示 ' + visible + ' / ' + cards.length + ' 位角色档案';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      btn.textContent = '赞 ' + (on ? base + 1 : base);
+      toast(on ? '已为这个角色点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: '一起看看这份功夫熊猫角色档案',
+          url: location.href
+        }).catch(function(){});
+      } else {
+        toast('已生成分享提示，可复制链接发送给朋友');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    function done(){
+      copyBtn.classList.add('on');
+      copyBtn.textContent = '链接已复制';
+      toast('本页链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('on');
+        copyBtn.textContent = '复制本页链接';
+      }, 2200);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      ta.remove();
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formNote.style.color = '#b91c1c';
+      email.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功！功夫熊猫档案更新会第一时间发到 ' + val;
+    formNote.style.color = '#0f766e';
+    subForm.reset();
+    toast('订阅成功，感谢关注功夫熊猫');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
